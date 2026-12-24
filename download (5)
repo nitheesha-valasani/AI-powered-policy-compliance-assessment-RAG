@@ -1,0 +1,27 @@
+# Environment & Secrets (NEVER commit API keys)
+.env
+.env.local
+*.env
+
+# Local Vector Store & Generated Data
+data/faiss_index/
+data/*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+ENV/
+.pytest_cache/
+.coverage
+
+# IDEs & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

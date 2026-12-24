@@ -1,0 +1,13 @@
+# Copy this file to .env and fill in your own Gemini API key.
+# NEVER commit .env or hardcode API keys in source files.
+
+GOOGLE_API_KEY=paste your GOOGLE_API_KEYC:\Users\HP\.gemini\antigravity\scratch\policy-compliance-rag
+
+# Optional overrides (defaults shown)
+GEMINI_MODEL=gemini-2.0-flash
+GEMINI_EMBEDDING_MODEL=gemini-embedding-001
+CHUNK_SIZE=900
+CHUNK_OVERLAP=150
+TOP_K_RESULTS=5
+GEMINI_TEMPERATURE=0.1
+MAX_PDF_SIZE_MB=25

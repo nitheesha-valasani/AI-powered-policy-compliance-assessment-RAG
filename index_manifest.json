@@ -1,0 +1,35 @@
+{
+  "documents": [
+    {
+      "filename": "sample_leave_attendance_policy.pdf",
+      "sha256": "0122d977ce0d8b4baa63ed88e3b1e74b8b67dce2fb397369d5a1ebde1de8d1de",
+      "page_count": 1,
+      "char_count": 1642,
+      "chunk_count": 3
+    },
+    {
+      "filename": "sample_data_security_policy.pdf",
+      "sha256": "0b6e77957d338c5f867bc5ed8eb907a1dbe84eff9bf03378cbb3a779011923d8",
+      "page_count": 1,
+      "char_count": 1673,
+      "chunk_count": 2
+    },
+    {
+      "filename": "sample_expense_reimbursement_policy (1).pdf",
+      "sha256": "c2d797e4415dfb11be18532d1730168b3ed7d46b4a8c2897e532a6fc6463a5cf",
+      "page_count": 1,
+      "char_count": 1479,
+      "chunk_count": 2
+    },
+    {
+      "filename": "sample_remote_work_policy.pdf",
+      "sha256": "b249451da2fd698e535f4fec6f0ca83aa1d585b96813df01bbfdf920897551bf",
+      "page_count": 1,
+      "char_count": 235,
+      "chunk_count": 1
+    }
+  ],
+  "embedding_model": "gemini-embedding-001",
+  "total_chunks": 8,
+  "updated_at": "2026-12-24T06:25:22.496567+00:00"
+}
